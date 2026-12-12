@@ -1,5 +1,12 @@
 # 💫 About Me:
-Hi! I'm Trisha, a first-year B.Tech Computer Science and Data Science student at NSUT, passionate about exploring the world of AI/ML, building meaningful tech solutions, and understanding how technology can solve real-world problems. I'm currently exploring research, strengthening my problem-solving skills, and turning ideas into projects.<br>Currently working on	AI/ML projects, NEXUS Research and strengthening my DSA skills<br> Looking to collaborate on	AI/ML, NLP and Data Science projects<br><br> Currently learning	Machine Learning, Data Structures & Algorithms and Deep Learning fundamentals<br>Ask me about	Python, DSA, NLP, Flask and my hackathon projects<br> Fun fact	I'm learning German and love exploring new languages and cultures!
+ Hi, I'm Trisha! 👋
+
+I'm a first-year **B.Tech Computer Science and Data Science student at NSUT**, passionate about exploring AI/ML, building meaningful tech solutions, and understanding how technology can solve real-world problems.
+-  Exploring research and working on AI/ML projects while strengthening my DSA skills.
+-  Open to collaborating on **AI/ML, NLP, and Data Science** projects.
+-  Currently learning **Machine Learning, Data Structures & Algorithms, and Deep Learning fundamentals**.
+-  Ask me about **Python, DSA, NLP, Flask, and my projects**.
+-  Learning German and love exploring new languages and cultures!
 
 
 ## 🌐 Socials:
